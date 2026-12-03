@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZIVA | Estratégia de marketing para Moçambique</title>
+<meta name="description" content="A ZIVA é uma consultoria de marketing estratégico para empresas de todo o Moçambique. Posicionamento, marca, comunicação e crescimento, decididos com o mercado como ele é.">
+<meta property="og:title" content="ZIVA | Estratégia de marketing para Moçambique">
+<meta property="og:description" content="Consultoria de marketing estratégico para empresas de todo o Moçambique.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOZ: segura, directa, de quem conhece o mercado moçambicano.
+   IDEIA: um dossiê de mercado impresso, com fotografia de reportagem e tipografia de cartaz.
+   IMAGEM: fotografia documental de várias províncias, escurecida e com grão.
+   COR E LETRA: preto e marfim em campos inteiros, dourado só em acentos; Anton nos títulos, Inter no texto.
+   GRELHA: alternância preto e marfim, títulos enormes, listas em linhas finas, números sem caixas. */
+:root{--preto:#0B0B0B;--marfim:#F0E8D9;--creme:#F3ECC4;--dourado:#B8963E;--dourado-esc:#8A6D24;--tinta:#151515}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--preto);color:var(--marfim);font:17px/1.6 'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20px)}
+.disp{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.95;letter-spacing:.5px}
+.ouro{color:var(--dourado)}
+.rotulo{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--dourado)}
+.grao{position:relative}
+.grao:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.16;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.btn{display:inline-flex;align-items:center;gap:14px;border:1.5px solid var(--creme);color:var(--creme);text-decoration:none;font-weight:700;font-size:15px;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:12px 14px 12px 28px;transition:background .25s,color .25s}
+.btn:hover,.btn:focus-visible{background:var(--creme);color:var(--preto)}
+.btn i{font-style:normal;width:36px;height:36px;border-radius:50%;background:var(--dourado);color:var(--preto);display:inline-flex;align-items:center;justify-content:center}
+:focus-visible{outline:2px solid var(--dourado);outline-offset:3px}
+.topo{position:fixed;inset:0 0 auto;z-index:10;transition:background .3s}
+.topo.solido{background:rgba(11,11,11,.92);backdrop-filter:blur(8px)}
+.topo .wrap{display:flex;justify-content:space-between;align-items:center;height:70px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;letter-spacing:.35em;font-size:16px;color:var(--marfim)}
+.marca img{width:36px;height:36px;border-radius:5px}
+.menu{display:flex;gap:26px;flex-wrap:wrap}
+.menu a{text-decoration:none;font-size:14px;font-weight:600;color:#DDD5C4}
+.menu a:hover{color:var(--creme)}
+.hero{min-height:100svh;display:flex;align-items:flex-end;background:#111 url('img/hero.jpg') 70% 40%/cover no-repeat}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,11,11,.9) 0%,rgba(11,11,11,.55) 45%,rgba(11,11,11,.12) 78%),linear-gradient(0deg,rgba(11,11,11,.95) 0%,rgba(11,11,11,0) 45%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-top:120px;padding-bottom:clamp(48px,8vh,96px)}
+.hero h1{font-size:clamp(56px,11vw,168px);color:var(--creme);margin:18px 0 28px;max-width:11ch}
+.hero p{max-width:560px;font-size:clamp(17px,1.5vw,20px);color:#E4DCCB;margin:0 0 34px}
+.marfim{background:var(--marfim);color:var(--tinta)}
+.manifesto{padding:clamp(90px,14vw,190px) 0}
+.manifesto .grande{font-family:'Anton',Impact,sans-serif;text-transform:uppercase;font-size:clamp(40px,6vw,92px);line-height:1;margin:0;color:var(--preto);max-width:15ch}
+.manifesto .grande span{color:var(--dourado-esc)}
+.manifesto .apoio{font-size:clamp(17px,1.5vw,21px);color:#3B372F;max-width:640px;margin:40px 0 0}
+.numeros{overflow:hidden;padding:clamp(90px,12vw,160px) 0;position:relative}
+.numeros .fundo{position:absolute;left:-2vw;top:50%;transform:translateY(-50%);font-family:'Anton',Impact,sans-serif;font-size:42vw;line-height:.8;color:#fff;opacity:.035;pointer-events:none}
+.numeros .wrap{position:relative}
+.numeros h2{font-size:clamp(32px,3.6vw,52px);color:var(--creme);margin:14px 0 60px;max-width:18ch}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px}
+.num b{display:block;font-family:'Anton',Impact,sans-serif;font-weight:400;font-size:clamp(52px,6.5vw,96px);line-height:1;color:var(--creme);white-space:nowrap}
+.num b small{font-size:.42em;color:var(--dourado);margin-left:6px}
+.num span{display:block;margin-top:14px;color:#BDB4A3;font-size:16px;max-width:24ch;border-top:1px solid #3A362F;padding-top:14px}
+.nota-num{margin-top:46px;color:#8F877A;font-size:14px}
+.historias-cab{padding:clamp(80px,10vw,130px) max(5vw,20px) 40px}
+.historias-cab h2{font-size:clamp(44px,7vw,110px);color:var(--creme);margin:14px 0 0}
+.painel{min-height:78vh;display:flex;align-items:flex-end;background:#111 center/cover no-repeat;margin-top:6px}
+.painel:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(11,11,11,.94) 0%,rgba(11,11,11,.35) 55%,rgba(11,11,11,.12) 100%)}
+.painel .wrap{position:relative;z-index:2;width:100%;padding-bottom:clamp(40px,7vh,80px)}
+.painel h3{font-size:clamp(40px,6.2vw,96px);color:var(--creme);margin:14px 0 18px;max-width:16ch}
+.painel p{max-width:560px;color:#E1D9C8;margin:0}
+.historias-pe{padding:44px max(5vw,20px) clamp(80px,10vw,120px);color:#BDB4A3}
+.historias-pe a{color:var(--creme);font-weight:700}
+.seccao{padding:clamp(90px,12vw,160px) 0}
+.seccao h2{font-size:clamp(44px,6.4vw,100px);margin:14px 0 18px;color:var(--preto)}
+.seccao .intro{max-width:640px;font-size:clamp(17px,1.4vw,20px);color:#3B372F;margin:0 0 50px}
+.rot-esc{color:var(--dourado-esc)}
+.linhas{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--preto)}
+.linhas li{display:grid;grid-template-columns:90px minmax(0,1fr) minmax(0,1.3fr);gap:28px;align-items:baseline;padding:30px 0;border-bottom:1px solid #CFC4AE}
+.linhas .n{font-family:'Anton',Impact,sans-serif;font-size:28px;color:var(--dourado-esc)}
+.linhas h3{margin:0;font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(24px,2.6vw,38px);line-height:1.05;color:var(--preto)}
+.linhas p{margin:0;color:#3B372F}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px);margin-top:90px}
+.duas h3{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(26px,2.8vw,40px);margin:0 0 18px;color:var(--preto)}
+.duas ul{list-style:none;padding:0;margin:0}
+.duas li{padding:16px 0;border-bottom:1px solid #CFC4AE;color:#2D2A24}
+.duas .nao li{color:#7A7365}
+.fundador{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:86vh}
+.fundador .foto{background:#111 url('img/estrategia.jpg') center/cover no-repeat;filter:grayscale(1) contrast(1.08)}
+.fundador .texto{padding:clamp(60px,8vw,120px) max(5vw,20px);display:flex;flex-direction:column;justify-content:center}
+.fundador blockquote{margin:22px 0 30px;font-family:'Anton',Impact,sans-serif;text-transform:uppercase;font-size:clamp(34px,4.4vw,66px);line-height:1.02;color:var(--creme)}
+.fundador .quem{color:#BDB4A3;max-width:520px;margin:0}
+.fundador .quem b{color:var(--creme)}
+.fecho{background:#111 url('img/fecho.jpg') 70% center/cover no-repeat;padding:clamp(100px,14vw,190px) 0}
+.fecho:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,11,11,.94) 0%,rgba(11,11,11,.8) 55%,rgba(11,11,11,.45) 100%)}
+.fecho .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(30px,6vw,90px);align-items:end}
+.fecho h2{font-size:clamp(60px,9.5vw,150px);color:var(--creme);margin:14px 0 20px}
+.fecho p{color:#DDD5C4;max-width:480px}
+form{display:grid;gap:14px;background:rgba(11,11,11,.6);border:1px solid #3A362F;padding:28px;border-radius:6px}
+label{font-size:13px;font-weight:600;letter-spacing:.06em;color:#CFC6B5}
+input,textarea{width:100%;font:16px 'Inter',sans-serif;color:var(--marfim);background:transparent;border:0;border-bottom:1px solid #5A5448;padding:10px 0 12px;min-height:44px}
+textarea{resize:vertical;min-height:96px}
+input:focus,textarea:focus{outline:none;border-bottom-color:var(--dourado)}
+form button{justify-self:start;margin-top:8px;cursor:pointer;background:var(--dourado);color:var(--preto);border:0;border-radius:999px;font:700 15px 'Inter',sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:15px 26px;min-height:48px}
+.aviso{font-size:14px;color:#BDB4A3;margin:0}
+.aviso a{color:var(--creme)}
+footer{border-top:1px solid #26231F;padding:30px 0;color:#8F877A;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+footer a{text-decoration:none;color:#CFC6B5;margin-right:18px}
+@media (max-width:900px){
+ .nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .linhas li{grid-template-columns:56px minmax(0,1fr)}
+ .linhas p{grid-column:2}
+ .fundador{grid-template-columns:1fr}
+ .fundador .foto{min-height:56vh}
+ .fecho .wrap{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+ .menu a:not(.cta){display:none}
+ .duas{grid-template-columns:1fr}
+ .painel{min-height:68vh}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="topo" id="topo">
+ <div class="wrap">
+  <a class="marca" href="#inicio"><img src="img/logo.svg" alt="Logótipo da ZIVA">ZIVA</a>
+  <nav class="menu"><a href="#historias">Histórias</a><a href="#como">Como pensamos</a><a href="#fundador">Quem somos</a><a class="cta" href="#falar">Falar</a></nav>
+ </div>
+</header>
+
+<main id="inicio">
+
+<section class="hero grao" aria-label="Dona de uma loja na Beira, à porta, ao fim do dia, com um caderno aberto">
+ <div class="wrap">
+  <span class="rotulo">Consultoria de marketing estratégico</span>
+  <h1 class="disp">Estratégia de marketing para <span class="ouro">Moçambique</span></h1>
+  <p>Ajudamos empresas de todo o país a decidir melhor o seu marketing: a quem falar, porque é que os clientes as escolhem e onde vale a pena pôr o dinheiro.</p>
+  <a class="btn" href="#falar">Fala connosco <i aria-hidden="true">→</i></a>
+ </div>
+</section>
+
+<section class="marfim manifesto">
+ <div class="wrap">
+  <p class="grande">O marketing não é anunciar mais. É <span>decidir melhor.</span></p>
+  <p class="apoio">A quem falar, o que dizer, onde investir e o que deixar de fazer. De Maputo a Pemba, cada mercado tem o seu ritmo, e é a partir dele que trabalhamos.</p>
+ </div>
+</section>
+
+<section class="numeros" aria-labelledby="t-num">
+ <div class="fundo" aria-hidden="true">ZIVA</div>
+ <div class="wrap">
+  <span class="rotulo">O percurso por trás da ZIVA</span>
+  <h2 id="t-num" class="disp">Marketing medido em vendas, não em gostos</h2>
+  <div class="nums">
+   <div class="num"><b data-n="6">6<small>M MZN</small></b><span>em vendas fechadas num grupo de branding e eventos</span></div>
+   <div class="num"><b data-n="18">18<small>M MZN</small></b><span>em oportunidades comerciais geradas pelo marketing</span></div>
+   <div class="num"><b data-n="7">7</b><span>marcas geridas em simultâneo, de tecnologia a recrutamento</span></div>
+   <div class="num"><b>2020</b><span>o ano em que começou a consultoria independente</span></div>
+  </div>
+  <p class="nota-num">Números do percurso profissional do fundador, antes e ao lado da ZIVA.</p>
+ </div>
+</section>
+
+<section id="historias" aria-labelledby="t-hist">
+ <div class="historias-cab">
+  <span class="rotulo">Histórias e dados</span>
+  <h2 id="t-hist" class="disp">O que o mercado está a ensinar</h2>
+ </div>
+ <article class="painel grao" style="background-image:url('img/movel.jpg')" aria-label="Agente de dinheiro móvel numa rua de Nampula">
+  <div class="wrap"><span class="rotulo">Dossiê ZIVA</span><h3 class="disp">Quase quatro contas no telemóvel por cada conta no banco</h3><p>O dinheiro móvel já é o banco de quem compra. Quem vende ainda não se organizou para isso.</p></div>
+ </article>
+ <article class="painel grao" style="background-image:url('img/loja.jpg')" aria-label="Dono de uma loja de bairro em Quelimane atrás do balcão">
+  <div class="wrap"><span class="rotulo">Situações VS</span><h3 class="disp">A loja que corre VS a loja que prepara Janeiro</h3><p>Duas lojas no mesmo bairro, o mesmo Dezembro. Uma acaba o mês cansada, a outra começa o ano com clientes.</p></div>
+ </article>
+ <article class="painel grao" style="background-image:url('img/padaria.jpg')" aria-label="Vendedor a carregar pão à porta de uma padaria em Inhambane">
+  <div class="wrap"><span class="rotulo">Conceito explicado</span><h3 class="disp">Porque é que a padaria vende todos os dias sem promoções?</h3><p>O negócio mais estável é o que entra na rotina do cliente.</p></div>
+ </article>
+ <div class="historias-pe">Novas histórias todas as semanas no <a href="https://www.instagram.com/ziva_mz/" target="_blank" rel="noopener">Instagram</a> e no <a href="https://www.linkedin.com/company/zivamz/" target="_blank" rel="noopener">LinkedIn</a>.</div>
+</section>
+
+<section id="como" class="marfim seccao">
+ <div class="wrap">
+  <span class="rotulo rot-esc">Como pensamos</span>
+  <h2 class="disp">Antes de mexer, perceber</h2>
+  <p class="intro">Quando uma empresa deixa de crescer, o problema raramente está num único sítio. Por isso olhamos para o marketing inteiro antes de mudar uma peça.</p>
+  <ol class="linhas">
+   <li><span class="n">01</span><h3>O marketing é um sistema</h3><p>Posicionamento, marca, comunicação, canais e a passagem para as vendas trabalham juntos. Melhorar uma parte sem ver as outras costuma sair caro.</p></li>
+   <li><span class="n">02</span><h3>O mercado é o de cá</h3><p>Dinheiro móvel, comércio de bairro, um Dezembro que vende de outra maneira, clientes que compram pelo WhatsApp. Partimos de Moçambique como ele é.</p></li>
+   <li><span class="n">03</span><h3>Decidir antes de gastar</h3><p>Primeiro percebemos o que está a acontecer, com os números da própria empresa. Só depois se decide onde investir e onde cortar.</p></li>
+   <li><span class="n">04</span><h3>Menos peças, mais foco</h3><p>Um plano que a equipa consegue cumprir vale mais do que dez ideias que ficam no papel.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="marfim seccao" style="padding-top:0" aria-labelledby="t-areas">
+ <div class="wrap">
+  <span class="rotulo rot-esc">Onde entramos</span>
+  <h2 id="t-areas" class="disp">Áreas de trabalho</h2>
+  <ol class="linhas">
+   <li><span class="n">01</span><h3>Diagnóstico de marketing</h3><p>O que o marketing está a fazer, o que devia estar a fazer e o que está a travar o crescimento.</p></li>
+   <li><span class="n">02</span><h3>Posicionamento e marca</h3><p>Para quem a empresa existe, porque é escolhida e como isso se vê em tudo o que comunica.</p></li>
+   <li><span class="n">03</span><h3>Comunicação e conteúdo</h3><p>A mensagem certa, no canal certo, com um ritmo que a equipa consegue manter.</p></li>
+   <li><span class="n">04</span><h3>Plano de crescimento</h3><p>Prioridades, orçamento e medição para os meses seguintes, ligados às vendas.</p></li>
+  </ol>
+  <div class="duas">
+   <div><h3>Com quem trabalhamos</h3><ul><li>Empresas que já vendem e querem crescer com mais clareza</li><li>Donos e directores que querem perceber, não só delegar</li><li>Marcas de qualquer província, do comércio aos serviços</li></ul></div>
+   <div class="nao"><h3>Com quem não trabalhamos</h3><ul><li>Quem procura só mais seguidores ou mais anúncios</li><li>Quem quer resultados garantidos em duas semanas</li><li>Quem não está disposto a olhar para os próprios números</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section id="fundador" class="fundador" aria-labelledby="t-fund">
+ <div class="foto grao" role="img" aria-label="Mãos a desenhar um esquema de funil num caderno, com um café ao lado"></div>
+ <div class="texto">
+  <span class="rotulo" id="t-fund">Quem está por trás</span>
+  <blockquote>Antes de dizer a uma empresa como vender mais, quero perceber porque é que ela vende.</blockquote>
+  <p class="quem"><b>Cristo Machaca</b>, fundador da ZIVA. Estratega de marketing com Duplo Master pela ENEB e vários anos a trabalhar com marcas moçambicanas, do comércio aos eventos e à tecnologia. Trabalhamos com poucas empresas de cada vez, para conhecermos bem cada uma.</p>
+ </div>
+</section>
+
+<section id="falar" class="fecho grao" aria-labelledby="t-falar">
+ <div class="wrap">
+  <div>
+   <span class="rotulo">Contacto</span>
+   <h2 id="t-falar" class="disp">Vamos <span class="ouro">falar?</span></h2>
+   <p>Conta-nos em poucas linhas o que a tua empresa faz e o que te preocupa no marketing. Respondemos para marcar uma conversa.</p>
+  </div>
+  <form id="f" novalidate>
+   <label for="nome">Nome</label><input id="nome" name="nome" autocomplete="name" required>
+   <label for="empresa">Empresa e cidade</label><input id="empresa" name="empresa" autocomplete="organization">
+   <label for="msg">O que te preocupa no marketing?</label><textarea id="msg" name="msg" required></textarea>
+   <button type="submit">Enviar por email</button>
+   <p class="aviso">Ou escreve directamente para <a href="mailto:machaca.holding@gmail.com">machaca.holding@gmail.com</a></p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>ZIVA · Consultoria de marketing estratégico · Moçambique · © 2026</span>
+  <span><a href="https://www.instagram.com/ziva_mz/" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/company/zivamz/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:machaca.holding@gmail.com">Email</a></span>
+ </div>
+</footer>
+
+<script>
+{
+ const topo=document.getElementById('topo');
+ const sol=()=>topo.classList.toggle('solido',window.scrollY>40);
+ addEventListener('scroll',sol,{passive:true});sol();
+ const reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const conta=el=>{
+  const alvo=+el.dataset.n, s=el.querySelector('small'), suf=s?s.outerHTML:'';
+  if(reduz)return;
+  const t0=performance.now(), d=1200;
+  const passo=t=>{const p=Math.min(1,(t-t0)/d);el.innerHTML=Math.round(alvo*(1-Math.pow(1-p,3)))+suf;if(p<1)requestAnimationFrame(passo)};
+  requestAnimationFrame(passo);
+ };
+ if('IntersectionObserver' in window){
+  const obs=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){conta(e.target);obs.unobserve(e.target)}}},{threshold:.6});
+  document.querySelectorAll('.num b[data-n]').forEach(b=>obs.observe(b));
+ }
+ document.getElementById('f').addEventListener('submit',ev=>{
+  ev.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  if(!v('nome')||!v('msg')){document.getElementById(v('nome')?'msg':'nome').focus();return}
+  const corpo='Nome: '+v('nome')+'\nEmpresa e cidade: '+v('empresa')+'\n\n'+v('msg');
+  location.href='mailto:machaca.holding@gmail.com?subject='+encodeURIComponent('Conversa com a ZIVA')+'&body='+encodeURIComponent(corpo);
+ });
+}
+</script>
+</body>
+</html>
